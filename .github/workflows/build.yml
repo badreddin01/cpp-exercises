@@ -1,0 +1,15 @@
+name: Build & Test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build all exercises (warnings are errors)
+        run: make -j
+      - name: Run tests
+        run: make test
