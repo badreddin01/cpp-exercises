@@ -1,5 +1,7 @@
 # C++ & C Exercises
 
+[![Build & Test](https://github.com/badreddin01/cpp-exercises/actions/workflows/build.yml/badge.svg)](https://github.com/badreddin01/cpp-exercises/actions/workflows/build.yml)
+
 Problem-solving exercises in **C++17** and **C11**. I wrote them while following the
 [Programming Advices](https://programmingadvices.com) course.
 
